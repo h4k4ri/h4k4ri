@@ -16,7 +16,22 @@ Sou curioso, gosto de desmontar sistemas e compartilhar projetos que acho intere
 
 - 🎯 Estudando para **OSCP** e **CPTS**
 - 🛡️ Segurança ofensiva, sistemas e automação
+- ☁️ Construindo uma plataforma de nuvem extensível: o **Orion**
 - 🧪 Ferramentas e projetos open source
+
+## 🚀 Projeto em destaque
+
+<p align="center">
+  <a href="https://github.com/h4k4ri/Orion"><img src="https://img.shields.io/badge/Orion-plataforma%20de%20nuvem%20extens%C3%ADvel-f2c94c?style=for-the-badge&logo=github&logoColor=000000&labelColor=0b0d0f" alt="Repositório do Orion" /></a>
+</p>
+
+**Orion** é uma plataforma de nuvem open source, *contract-driven* e extensível, construída em torno de um microkernel independente de provedores e de um ecossistema de plugins:
+
+- 🧩 **Microkernel** em Go com contratos versionados (`kind@version`), registro com rejeição de duplicatas e reconciliação
+- 🔌 **Plugin SDK** em Go com manifesto rico (`provides`/`requires`/`permissions`) e dispatch de recursos, serviços e workflows
+- 🚌 **Service Bus** com descoberta, autorização entre plugins e dependências; **eventos duráveis** com outbox, deduplicação e replay
+- 🌐 **API pública** com discovery e operações genéricas + **Client SDK** independente
+- ⚙️ Plugins de referência para **billing**, **secrets** e **Terraform/OpenTofu**
 
 ## 🧰 Stack
 
