@@ -42,9 +42,9 @@ Sou curioso, gosto de desmontar sistemas e compartilhar projetos que acho intere
 ## 🔒 Contribuições privadas
 
 <!-- PRIVATE_COMMITS:START -->
-> **1 commit** em repositórios privados em 2026 · **55 contribuições privadas**
+> **15 repositórios privados** em 2026 · **2439 contribuições privadas**
 >
-> Atualizado em 05/10/2026.
+> Atualizado em 10/12/2026.
 <!-- PRIVATE_COMMITS:END -->
 
 <p align="center"><sub>Totais agregados, atualizados automaticamente pelo GitHub Actions.</sub></p>

@@ -16,19 +16,19 @@
 
   <rect x="36" y="128" width="648" height="46" rx="12" fill="#0b0d0f" stroke="#374151" />
   <text x="58" y="157" class="mono" fill="#f2c94c" font-size="16">mirai-school</text>
-  <text x="660" y="157" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">0 commits</text>
+  <text x="660" y="157" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">updated 2026-12-09</text>
 
   <rect x="36" y="184" width="648" height="46" rx="12" fill="#0b0d0f" stroke="#374151" />
-  <text x="58" y="213" class="mono" fill="#f2c94c" font-size="16">ProxHub</text>
-  <text x="660" y="213" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">1 commit</text>
+  <text x="58" y="213" class="mono" fill="#f2c94c" font-size="16">Morpheus</text>
+  <text x="660" y="213" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">updated 2026-12-01</text>
 
   <rect x="36" y="240" width="312" height="46" rx="12" fill="#0b0d0f" stroke="#374151" />
   <text x="58" y="269" class="mono" fill="#f2c94c" font-size="16">psycho</text>
-  <text x="324" y="269" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">0 commits</text>
+  <text x="324" y="269" class="mono" fill="#9ca3af" font-size="12" text-anchor="end">updated 2026-11-17</text>
 
   <rect x="372" y="240" width="312" height="46" rx="12" fill="#0b0d0f" stroke="#374151" />
   <text x="394" y="269" class="mono" fill="#f2c94c" font-size="16">tablegame_firebase</text>
-  <text x="660" y="269" class="mono" fill="#9ca3af" font-size="13" text-anchor="end">0 commits</text>
+  <text x="660" y="269" class="mono" fill="#9ca3af" font-size="12" text-anchor="end">updated 2023-10-01</text>
 
-  <text x="36" y="320" class="mono" fill="#d1d5db" font-size="13">4 repositories · 55 contributions · 1 commit this year</text>
+  <text x="36" y="320" class="mono" fill="#d1d5db" font-size="13">15 private repositories · 2439 contributions in 2026</text>
 </svg>
